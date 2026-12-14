@@ -32,9 +32,9 @@ Treina uma CNN simples no CIFAR-10 (10 classes de imagens coloridas 32×32) e me
 
 **1. Criar o ambiente e instalar as dependências**
 ```bash
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
+python3 -m venv venv_cnn
+source venv_cnn/bin/activate
+pip3 install -r requirements.txt
 ```
 
 **2. Jupyter Lab (`notebook.ipynb`)**
